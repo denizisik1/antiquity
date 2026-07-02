@@ -1,0 +1,1 @@
+Search through git history and display in GUI.
